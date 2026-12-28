@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-01)
+## Unreleased (2026-12-28)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - **fix:** preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574) _(by Rajan Pantha)_
 -   [`a0117e2`](https://github.com/stdlib-js/stdlib/commit/a0117e27e6c47e9f96b3a2017edb2fff6b249683) - **chore:** update keywords [(#13235)](https://github.com/stdlib-js/stdlib/pull/13235) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,9 +35,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   Rajan Pantha
 
 </section>
 
