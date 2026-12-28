@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`fb82e98`](https://github.com/stdlib-js/stdlib/commit/fb82e98b3eddb9bb77b37c56fc7d731aa705747e) - **style:** remove line breaks _(by Athan Reines)_
 -   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - **fix:** preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574) _(by Rajan Pantha)_
 -   [`a0117e2`](https://github.com/stdlib-js/stdlib/commit/a0117e27e6c47e9f96b3a2017edb2fff6b249683) - **chore:** update keywords [(#13235)](https://github.com/stdlib-js/stdlib/pull/13235) _(by Philipp Burckhardt)_
 
@@ -35,8 +36,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
 -   Philipp Burckhardt
 -   Rajan Pantha
 
